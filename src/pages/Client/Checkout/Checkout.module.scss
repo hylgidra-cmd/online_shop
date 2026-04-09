@@ -1,0 +1,112 @@
+.checkoutPage {
+  background: #f8fafc;
+  min-height: 100vh;
+  padding: 60px 0;
+
+  .container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 380px;
+    gap: 40px;
+    padding: 0 20px;
+
+    @media (max-width: 900px) { grid-template-columns: 1fr; }
+  }
+
+  .mainForm {
+    h2 { font-size: 28px; font-weight: 800; margin-bottom: 35px; color: #0f172a; }
+
+    .section {
+      background: #fff;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+      margin-bottom: 25px;
+
+      h3 { font-size: 18px; color: #64748b; margin-bottom: 20px; font-weight: 600; }
+    }
+  }
+
+  .inputGroup {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+
+    input {
+      width: 100%;
+      height: 55px;
+      padding: 0 20px;
+      background: #f1f5f9;
+      border: 2px solid transparent;
+      border-radius: 12px;
+      font-size: 16px;
+      transition: 0.3s;
+      &:focus { border-color: #3b82f6; background: #fff; outline: none; }
+    }
+  }
+
+  select {
+    width: 100%;
+    height: 55px;
+    background: #f1f5f9;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    padding: 0 15px;
+    font-size: 16px;
+    &:focus { border-color: #3b82f6; background: #fff; }
+  }
+
+  .paymentMethods {
+    display: flex;
+    gap: 15px;
+
+    label {
+      flex: 1;
+      padding: 20px;
+      border: 2px solid #f1f5f9;
+      border-radius: 12px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 600;
+      transition: 0.3s;
+
+      &.active {
+        border-color: #3b82f6;
+        background: rgba(59, 130, 246, 0.05);
+        color: #3b82f6;
+      }
+
+      input { display: none; }
+    }
+  }
+
+  .summaryCard {
+    background: #fff;
+    padding: 35px;
+    border-radius: 24px;
+    height: fit-content;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+    border: 1px solid #f1f5f9;
+
+    .row { display: flex; justify-content: space-between; margin-bottom: 12px; color: #64748b; }
+    .final { font-size: 24px; font-weight: 900; color: #0f172a; margin-top: 15px; }
+    
+    .orderBtn {
+      width: 100%;
+      height: 60px;
+      margin-top: 30px;
+      background: #10b981;
+      color: #fff;
+      border: none;
+      border-radius: 16px;
+      font-size: 18px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: 0.3s;
+      &:hover { background: #059669; transform: scale(1.02); }
+    }
+  }
+}

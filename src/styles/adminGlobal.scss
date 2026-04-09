@@ -1,0 +1,39 @@
+// 1. Ranglar (Variables)
+$primary: #0ea5e9;
+$dark: #1e293b;
+$light-bg: #f8fafc;
+$text-main: #334155;
+$text-muted: #64748b;
+$white: #ffffff;
+$border-color: #e2e8f0;
+
+// 2. Mixinlar (Mana shu qism xatoni tuzatadi)
+@mixin card {
+  background: $white;
+  border-radius: 12px;
+  padding: 20px;
+  border: 1px solid $border-color;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+@mixin table-style {
+  width: 100%;
+  border-collapse: collapse;
+  
+  thead {
+    background-color: #f1f5f9;
+    th {
+      padding: 12px 15px;
+      text-align: left;
+      font-weight: 600;
+      color: $text-muted;
+      font-size: 14px;
+    }
+  }
+
+  tbody tr {
+    border-bottom: 1px solid #f1f5f9;
+    &:hover { background-color: #fbfcfe; }
+    td { padding: 12px 15px; color: $text-main; }
+  }
+}

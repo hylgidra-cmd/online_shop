@@ -1,0 +1,40 @@
+.productCard {
+    position: relative;
+    background: #fff;
+    border-radius: 12px;
+    padding: 12px;
+    border: 1px solid transparent;
+    transition: 0.3s;
+
+    &:hover {
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        .favoriteBtn { opacity: 1; }
+    }
+
+    .favoriteBtn {
+        position: absolute;
+        top: 10px;
+        right: 10px;
+        z-index: 5;
+        cursor: pointer;
+        color: #8b8e99;
+        &.active { color: #7000ff; }
+    }
+
+    .cardImage {
+        width: 100%;
+        height: 180px;
+        img { width: 100%; height: 100%; object-fit: contain; }
+    }
+
+    .cardInfo {
+        h3 { font-size: 14px; height: 40px; overflow: hidden; margin: 10px 0; font-weight: 400; }
+        .price { font-size: 18px; font-weight: 700; margin-bottom: 10px; }
+        
+        .actionBox {
+            display: flex; gap: 8px;
+            .button { flex: 1; border: 1px solid #7000ff; color: #7000ff; background: none; border-radius: 8px; cursor: pointer; &:hover { background: #7000ff; color: #fff; } }
+            .cartIcon { width: 38px; height: 38px; border: 1px solid #e5e7eb; border-radius: 8px; display: flex; align-items: center; justify-content: center; cursor: pointer; }
+        }
+    }
+}

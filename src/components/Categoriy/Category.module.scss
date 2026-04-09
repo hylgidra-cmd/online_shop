@@ -1,0 +1,41 @@
+.category {
+  display: flex;
+  gap: 12px;
+  list-style: none;
+  padding: 20px 10px;
+  margin: 0 auto;
+  max-width: 1500px;
+  overflow-x: auto; // Gorizontal surilish
+  white-space: nowrap;
+  scrollbar-width: none; // Firefox uchun scrollbarni yashirish
+
+  &::-webkit-scrollbar {
+    display: none; // Chrome va Safari uchun scrollbarni yashirish
+  }
+
+  li {
+    flex-shrink: 0;
+
+    a {
+      display: inline-block;
+      text-decoration: none;
+      color: #334155;
+      font-size: 14px;
+      font-weight: 600;
+      background-color: #f1f5f9;
+      padding: 10px 20px;
+      border-radius: 10px;
+      transition: all 0.3s ease;
+      border: 1px solid transparent;
+      text-transform: capitalize;
+
+      &:hover {
+        background-color: #ffffff;
+        color: #2563eb;
+        border-color: #ffc107; // Texnomart sariq rangi
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        transform: translateY(-2px);
+      }
+    }
+  }
+}

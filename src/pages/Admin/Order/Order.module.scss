@@ -1,0 +1,55 @@
+@import "../../../styles/adminGlobal";
+
+.container {
+  h1 {
+    margin-bottom: 25px;
+    font-size: 24px;
+  }
+
+  .orderTable {
+    @include card;
+    padding: 0;
+    overflow: hidden;
+
+    table {
+      @include table-style;
+
+      .statusBadge {
+        background: #dcfce7;
+        color: #166534;
+        padding: 4px 12px;
+        border-radius: 20px;
+        font-size: 12px;
+        font-weight: 600;
+      }
+
+      .viewBtn {
+        background: none;
+        border: 1px solid $primary;
+        color: $primary;
+        padding: 5px 12px;
+        border-radius: 6px;
+        font-size: 12px;
+        cursor: pointer;
+        transition: 0.3s;
+
+        &:hover {
+          background: $primary;
+          color: white;
+        }
+      }
+    }
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

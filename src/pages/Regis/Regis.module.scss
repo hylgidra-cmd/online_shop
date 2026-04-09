@@ -1,0 +1,96 @@
+$purple: #7000ff;
+$gray: #f2f4f7;
+
+.authPage,
+.regisPage {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fff;
+}
+
+.card {
+    width: 100%;
+    max-width: 400px;
+    padding: 32px;
+    border: 1px solid #e5e5e5;
+    border-radius: 16px;
+    text-align: center;
+
+    h2 {
+        font-size: 24px;
+        margin-bottom: 24px;
+        color: #1f2026;
+    }
+}
+
+.field {
+    text-align: left;
+    margin-bottom: 16px;
+
+    label {
+        display: block;
+        font-size: 14px;
+        margin-bottom: 6px;
+        color: #4d4e59;
+    }
+
+    input {
+        width: 100%;
+        padding: 12px 16px;
+        border: 1px solid #d1d1d1;
+        border-radius: 10px;
+        font-size: 16px;
+        background: $gray;
+
+        &:focus {
+            border-color: $purple;
+            background: #fff;
+            outline: none;
+        }
+    }
+}
+
+.loginBtn,
+.regisBtn {
+    width: 100%;
+    padding: 14px;
+    background: $purple;
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 10px;
+
+    &:hover {
+        opacity: 0.9;
+    }
+}
+
+.footer,
+.backBtn {
+    margin-top: 24px;
+
+    p {
+        font-size: 14px;
+        color: #8b8e99;
+    }
+
+    .regisLink,
+    &.backBtn {
+        background: none;
+        border: none;
+        color: $purple;
+        font-weight: 600;
+        cursor: pointer;
+        font-size: 14px;
+        margin-top: 8px;
+
+        &:hover {
+            text-decoration: underline;
+        }
+    }
+}

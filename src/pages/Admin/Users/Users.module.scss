@@ -1,0 +1,60 @@
+@import "../../../styles/adminGlobal";
+
+.container {
+  animation: fadeIn 0.5s ease-in;
+  
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 25px;
+    h1 { font-size: 24px; color: $dark; }
+    span { color: $text-muted; font-size: 14px; }
+  }
+}
+
+.userGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+
+  .userCard {
+    @include card;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    transition: 0.3s;
+    border-left: 4px solid transparent;
+
+    &:hover {
+      transform: translateY(-5px);
+      border-left-color: $primary;
+      box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    }
+
+    .avatar {
+      width: 50px;
+      height: 50px;
+      background: linear-gradient(135deg, #e0f2fe 0%, #bae6fd 100%);
+      color: #0369a1;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 18px;
+    }
+
+    .info {
+      h3 { font-size: 16px; margin-bottom: 5px; display: flex; align-items: center; gap: 5px; }
+      p { 
+        font-size: 13px; 
+        color: $text-muted; 
+        margin: 3px 0; 
+        display: flex; 
+        align-items: center; 
+        gap: 6px; 
+      }
+    }
+  }
+}

@@ -1,0 +1,206 @@
+// Variables
+$primary-color: #fbc100;
+$text-dark: #1a1a1a;
+$text-gray: #757575;
+$bg-light: #f4f7f9;
+$white: #ffffff;
+$shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+$transition: all 0.3s ease;
+
+.header {
+  background: $white;
+  box-shadow: $shadow;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+
+  .mainHeader {
+    padding: 15px 0;
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 30px;
+    }
+  }
+}
+
+.logo {
+  text-decoration: none;
+
+  h1 {
+    font-size: 28px;
+    font-weight: 800;
+    color: $text-dark;
+    margin: 0;
+
+    span {
+      color: $primary-color;
+    }
+  }
+}
+
+.searchWrapper {
+  flex: 1;
+  display: flex;
+  position: relative;
+  max-width: 600px;
+
+  input {
+    width: 100%;
+    padding: 12px 20px;
+    padding-right: 55px;
+    border: 2px solid #edf2f7;
+    border-radius: 12px;
+    font-size: 15px;
+    transition: $transition;
+    outline: none;
+
+    &:focus {
+      border-color: $primary-color;
+      box-shadow: 0 0 0 4px rgba($primary-color, 0.1);
+    }
+  }
+
+  .searchBtn {
+    position: absolute;
+    right: 5px;
+    top: 5px;
+    bottom: 5px;
+    width: 45px;
+    background: $primary-color;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: $transition;
+
+    &:hover {
+      background: darken($primary-color, 10%);
+    }
+  }
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+
+  .actionItem {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    text-decoration: none;
+    color: $text-dark;
+    position: relative;
+    transition: $transition;
+
+    &:hover {
+      color: $primary-color;
+
+      .iconCircle {
+        background: rgba($primary-color, 0.1);
+      }
+    }
+
+    .iconCircle {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: $bg-light;
+      margin-bottom: 4px;
+      transition: $transition;
+      position: relative;
+
+      .badge {
+        position: absolute;
+        top: -5px;
+        right: -5px;
+        background: #ff4d4f;
+        color: white;
+        font-size: 11px;
+        font-weight: bold;
+        padding: 2px 6px;
+        border-radius: 10px;
+        border: 2px solid $white;
+      }
+    }
+
+    .textInfo {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+
+      span {
+        font-size: 13px;
+        font-weight: 500;
+      }
+
+      .rotate {
+        transform: rotate(180deg);
+        transition: $transition;
+      }
+    }
+  }
+}
+
+.dropdown {
+  position: absolute;
+  top: 110%;
+  right: 0;
+  background: $white;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  border-radius: 12px;
+  width: 180px;
+  overflow: hidden;
+  animation: slideIn 0.3s ease;
+
+  .menuList {
+    list-style: none;
+    padding: 8px 0;
+    margin: 0;
+
+    li {
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 14px;
+      font-weight: 500;
+      transition: $transition;
+
+      &:hover {
+        background: $bg-light;
+        color: $primary-color;
+      }
+
+      &.logout {
+        color: #ff4d4f;
+        border-top: 1px solid #eee;
+      }
+    }
+  }
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
